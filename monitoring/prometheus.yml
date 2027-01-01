@@ -1,0 +1,7 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: forge-cad-api
+    static_configs:
+      - targets: ["api:8092"]
